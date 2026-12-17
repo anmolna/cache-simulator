@@ -1,0 +1,20 @@
+
+---- associativity 1 (0 = fully associative) ----
+L1: 32 KB, 64 B line, 1-way (512 sets), LRU, write-back/write-allocate
+L1  accesses 33619968 | hits 16673408 | misses 16946560 | miss rate 50.406% | writebacks 65535
+    misses by type: compulsory 12288 (0.1%) | capacity 1044480 (6.2%) | conflict 15889792 (93.8%)
+
+---- associativity 2 (0 = fully associative) ----
+L1: 32 KB, 64 B line, 2-way (256 sets), LRU, write-back/write-allocate
+L1  accesses 33619968 | hits 16704256 | misses 16915712 | miss rate 50.314% | writebacks 65520
+    misses by type: compulsory 12288 (0.1%) | capacity 1044480 (6.2%) | conflict 15858944 (93.8%)
+
+---- associativity 8 (0 = fully associative) ----
+L1: 32 KB, 64 B line, 8-way (64 sets), LRU, write-back/write-allocate
+L1  accesses 33619968 | hits 16704512 | misses 16915456 | miss rate 50.314% | writebacks 65520
+    misses by type: compulsory 12288 (0.1%) | capacity 1044480 (6.2%) | conflict 15858688 (93.8%)
+
+---- associativity 0 (0 = fully associative) ----
+L1: 32 KB, 64 B line, 512-way (1 sets), LRU, write-back/write-allocate
+L1  accesses 33619968 | hits 32563200 | misses 1056768 | miss rate 3.143% | writebacks 4094
+    misses by type: compulsory 12288 (1.2%) | capacity 1044480 (98.8%) | conflict 0 (0.0%)
