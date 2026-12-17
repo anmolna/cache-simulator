@@ -1,0 +1,13 @@
+L1: 32 KB, 64 B line, 8-way (64 sets), LRU, write-back/write-allocate
+
+== naive (i-j-k), N=256 ==
+L1  accesses 33619968 | hits 16704512 | misses 16915456 | miss rate 50.314% | writebacks 65520
+    misses by type: compulsory 12288 (0.1%) | capacity 1044480 (6.2%) | conflict 15858688 (93.8%)
+
+== reorder (i-k-j), N=256 ==
+L1  accesses 50397184 | hits 49340416 | misses 1056768 | miss rate 2.097% | writebacks 4080
+    misses by type: compulsory 12288 (1.2%) | capacity 1044480 (98.8%) | conflict 0 (0.0%)
+
+== tiled (block 32), N=256 ==
+L1  accesses 50855936 | hits 50278008 | misses 577928 | miss rate 1.136% | writebacks 32752
+    misses by type: compulsory 12288 (2.1%) | capacity 57344 (9.9%) | conflict 508296 (88.0%)
